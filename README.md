@@ -11,36 +11,25 @@
 - 🧮 Building **SuperCalc**, a math and physics app that shows every step of the solution, backed by 924 tests.
 - 📊 Data tools: research analytics with **PEA-i**, and a phone dashboard for Codex and Claude Code usage built on OpenUsage, **Agent Monitor**.
 
-### Featured projects
+### Apps
 
 <table>
   <tr>
-    <td width="55%">
-      <a href="https://github.com/nxmxl3zz/Finarez"><img src="./assets/finarez.png" alt="The Finarez homepage: Maneja tus finanzas como un pro, with the dashboard in a browser and two phones"></a>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nxmxl3zz/Finarez"><img src="./assets/finarez.png" alt="The Finarez homepage with the dashboard in a browser and two phones" width="100%"></a>
       <h3><a href="https://github.com/nxmxl3zz/Finarez">Finarez</a></h3>
-      A personal finance app for Colombia, in Spanish: accounts, budgets, savings goals, debts, investments, reports and net worth, with annual tax summaries for the DIAN.
-      <br><br>
-      A double-entry ledger with exact money underneath, and each person's data isolated in the database itself.
+      Personal finance for Colombia, in Spanish: accounts, budgets, savings goals, debts and tax summaries.
       <br><br>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
       <br><br>
       <a href="https://finarez.app"><strong>Open the app →</strong></a>
     </td>
-  </tr>
-  <tr>
-    <td width="55%">
-      <a href="https://github.com/nxmxl3zz/SuperCalc"><img src="./assets/supercalc.png" alt="SuperCalc home screen"></a>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nxmxl3zz/SuperCalc"><img src="./assets/supercalc.png" alt="SuperCalc home screen" width="100%"></a>
       <h3><a href="https://github.com/nxmxl3zz/SuperCalc">SuperCalc</a></h3>
-      A scientific calculator and math visualization app. It solves algebra, calculus, statistics, numerical analysis, logic and physics exercises with the full step-by-step working and a graph.
-      <br><br>
-      Installable and offline-ready, with no framework and no dependencies, and backed by over 900 tests.
+      Scientific calculator that solves math and physics exercises with every step and a graph.
       <br><br>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
       <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA">
@@ -48,30 +37,42 @@
       <a href="https://supercalc-sooty.vercel.app"><strong>Open the app →</strong></a>
     </td>
   </tr>
+</table>
+
+### Developer tools
+
+<table>
   <tr>
-    <td width="55%">
-      <a href="https://github.com/nxmxl3zz/agent-monitor"><img src="./assets/agent-monitor.png" alt="Agent Monitor dashboard"></a>
+    <td width="50%">
+      <a href="https://github.com/nxmxl3zz/agent-monitor"><img src="./assets/agent-monitor.png" alt="Agent Monitor dashboard" width="100%"></a>
     </td>
-    <td>
+    <td width="50%">
       <h3><a href="https://github.com/nxmxl3zz/agent-monitor">Agent Monitor</a></h3>
-      A fork of <a href="https://github.com/janekbaraniewski/openusage">OpenUsage</a> that adds a live dashboard for Codex and Claude Code subscriptions: quota gauges, token usage by model and cache, and agent sessions, in the terminal and on your phone.
-      <br><br>
-      Phone access runs through a private Tailscale network that a built-in installer sets up.
+      A fork of <a href="https://github.com/janekbaraniewski/openusage">OpenUsage</a>: live Codex and Claude Code usage, in the terminal and on your phone.
       <br><br>
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
       <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale">
     </td>
   </tr>
+</table>
+
+### University projects
+
+<table>
   <tr>
-    <td width="55%">
-      <a href="https://github.com/nxmxl3zz/pea-i-upc"><img src="./assets/pea-i.png" alt="PEA-i research dashboard"></a>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nxmxl3zz/pea-i-upc"><img src="./assets/pea-i.png" alt="PEA-i research dashboard" width="100%"></a>
       <h3><a href="https://github.com/nxmxl3zz/pea-i-upc">PEA-i UPC</a></h3>
-      A research output manager for the Universidad Popular del Cesar: groups, researchers and products, automatic validation, a review queue, charts, and the Minciencias 2024 production indicator.
+      Research output manager for the Universidad Popular del Cesar, with validation and charts.
       <br><br>
-      A CustomTkinter desktop app driven by a C++17 engine over JSON, with a Python fallback.
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17">
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nxmxl3zz/Grafos"><img src="./assets/grafos.png" alt="PERA showing the price of a road trip over a map of Colombia" width="100%"></a>
+      <h3><a href="https://github.com/nxmxl3zz/Grafos">Grafos</a></h3>
+      AVL trees animated step by step, and road trip prices across Colombia over a route graph.
       <br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17">
@@ -100,8 +101,9 @@
 |---|---|
 | [Finarez](https://github.com/nxmxl3zz/Finarez) | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"> <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> 
 | [SuperCalc](https://github.com/nxmxl3zz/SuperCalc) | <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"> <img src="https://img.shields.io/badge/Canvas_2D-4B5563?style=flat-square" alt="Canvas 2D"> <img src="https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black" alt="SVG"> |
-| [PEA-i UPC](https://github.com/nxmxl3zz/pea-i-upc) | <img src="https://img.shields.io/badge/CustomTkinter-2F8F7A?style=flat-square" alt="CustomTkinter"> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake"> <img src="https://img.shields.io/badge/Web_scraping-4B5563?style=flat-square" alt="Web scraping"> |
 | [Agent Monitor](https://github.com/nxmxl3zz/agent-monitor) | <img src="https://img.shields.io/badge/Bubble_Tea-FF5F87?style=flat-square" alt="Bubble Tea"> <img src="https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white" alt="ECharts"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> |
+| [PEA-i UPC](https://github.com/nxmxl3zz/pea-i-upc) | <img src="https://img.shields.io/badge/CustomTkinter-2F8F7A?style=flat-square" alt="CustomTkinter"> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake"> <img src="https://img.shields.io/badge/Web_scraping-4B5563?style=flat-square" alt="Web scraping"> |
+| [Grafos](https://github.com/nxmxl3zz/Grafos) | <img src="https://img.shields.io/badge/CustomTkinter-2F8F7A?style=flat-square" alt="CustomTkinter"> <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake"> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"> <img src="https://img.shields.io/badge/Folium-77B829?style=flat-square" alt="Folium"> <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=black" alt="OpenStreetMap"> |
 | Day to day | <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> |
 
 ### Contact
